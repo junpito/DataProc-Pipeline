@@ -1,0 +1,10 @@
+requests~=2.32
+beautifulsoup4~=4.12
+pandas~=2.2
+sqlalchemy~=2.0
+psycopg2-binary~=2.9
+gspread~=6.1
+oauth2client~=4.1
+pytest~=8.3
+pytest-cov~=6.0
+coverage~=7.6
